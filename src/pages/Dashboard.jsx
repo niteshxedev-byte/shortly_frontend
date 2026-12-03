@@ -190,7 +190,7 @@ export default function Dashboard() {
     const handleCopy = (slugOrUrl) => {
         const textToCopy = slugOrUrl?.startsWith("http")
             ? slugOrUrl
-            : `https://shortly.app/${slugOrUrl}`;
+            : `https://short_link.app/${slugOrUrl}`;
         navigator.clipboard.writeText(textToCopy);
         setCopied(true);
         setTimeout(() => setCopied(false), 2000);
@@ -339,7 +339,7 @@ export default function Dashboard() {
                         {/* Header bar with 'X' button */}
                         <div className="flex justify-between items-center bg-[#C2CAD0] px-4 py-3 border-black border-b-2">
                             <span className="font-['Oswald'] font-bold text-xl uppercase tracking-wider">
-                                Shortly
+                                short_link
                             </span>
                             <button
                                 type="button"
@@ -1058,7 +1058,7 @@ export default function Dashboard() {
                 {/* Bottom Section with horizontal divider line from the diagram */}
                 <div className="bg-[#C2CAD0] p-4 border-black border-t-2">
                     <p className="font-mono text-[11px] text-black/60 text-center">
-                        Shortly &copy; {new Date().getFullYear()}
+                        short_link &copy; {new Date().getFullYear()}
                     </p>
                 </div>
             </aside>

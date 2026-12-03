@@ -1,3 +1,4 @@
+import { useEffect } from "react"
 import { Route, Routes } from "react-router-dom"
 import { ReactLenis } from "lenis/react"
 import 'lenis/dist/lenis.css'
@@ -8,6 +9,16 @@ import Dashboard from "./pages/Dashboard.jsx"
 import ProtectedRoute from "./components/ProtectedRoute.jsx"
 
 const App = () => {
+  // Ping backend root route on app load so cold/sleeping hosts wake up early
+  useEffect(() => {
+    const controller = new AbortController()
+    const apiUrl = (import.meta.env.VITE_API_URL || "http://localhost:5000").replace(/\/+$/, "")
+
+    fetch(`${apiUrl}/`, { signal: controller.signal }).catch(() => {})
+
+    return () => controller.abort()
+  }, [])
+
   return (
     <ReactLenis root>
       <Routes>

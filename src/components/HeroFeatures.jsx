@@ -1,5 +1,3 @@
-const bars = [30, 55, 40, 75, 60, 90, 70];
-
 const qrPattern = [
     1, 1, 1, 0, 1,
     1, 0, 1, 1, 0,
@@ -21,7 +19,7 @@ const HeroFeatures = () => {
                     Full control.
                 </h2>
 
-                <div className="gap-8 grid sm:grid-cols-2 mt-12">
+                <div className="gap-8 grid md:grid-cols-3 mt-12">
                     {/* 01 Custom URLs */}
                     <div className="bg-white shadow-[6px_6px_0_0_#000] p-6 border-2 border-black">
                         <div className="flex justify-between items-center">
@@ -38,41 +36,14 @@ const HeroFeatures = () => {
                             easy to share.
                         </p>
                         <div className="bg-[#EFEDE6] mt-5 px-4 py-3 border-2 border-black font-mono text-sm">
-                            shortly.app/<span className="bg-[#FFD23F] px-1">my-portfolio</span>
+                            short_link.app/<span className="bg-[#FFD23F] px-1">my-portfolio</span>
                         </div>
                     </div>
 
-                    {/* 02 Analytics */}
+                    {/* 02 Expire time */}
                     <div className="bg-white shadow-[6px_6px_0_0_#000] p-6 border-2 border-black">
                         <div className="flex justify-between items-center">
                             <span className="font-mono text-black/40 text-sm">02</span>
-                            <span className="flex justify-center items-center bg-[#FFD23F] border-2 border-black w-11 h-11 text-2xl">
-                                <i className="ri-bar-chart-box-line" />
-                            </span>
-                        </div>
-                        <h3 className="mt-3 font-['Oswald'] text-3xl uppercase">
-                            Analytics
-                        </h3>
-                        <p className="mt-2 text-black/70">
-                            See how many people clicked your link and when. Simple numbers, no
-                            noise.
-                        </p>
-                        <div className="flex items-end gap-2 mt-5 border-black border-b-2 h-20">
-                            {bars.map((h, i) => (
-                                <div
-                                    key={i}
-                                    style={{ height: `${h}%` }}
-                                    className={`flex-1 border-2 border-b-0 border-black ${i === 5 ? "bg-[#FFD23F]" : "bg-black"
-                                        }`}
-                                />
-                            ))}
-                        </div>
-                    </div>
-
-                    {/* 03 Expire time */}
-                    <div className="bg-white shadow-[6px_6px_0_0_#000] p-6 border-2 border-black">
-                        <div className="flex justify-between items-center">
-                            <span className="font-mono text-black/40 text-sm">03</span>
                             <span className="flex justify-center items-center bg-[#FFD23F] border-2 border-black w-11 h-11 text-2xl">
                                 <i className="ri-timer-line" />
                             </span>
@@ -85,17 +56,17 @@ const HeroFeatures = () => {
                             own.
                         </p>
                         <div className="flex justify-between items-center bg-[#EFEDE6] mt-5 px-4 py-3 border-2 border-black font-mono text-sm">
-                            <span>shortly.app/x7Kp2</span>
+                            <span>short_link.app/x7Kp2</span>
                             <span className="bg-[#FFD23F] px-2 py-0.5 border-2 border-black text-xs uppercase">
                                 Expires in 24h
                             </span>
                         </div>
                     </div>
 
-                    {/* 04 QR code */}
+                    {/* 03 QR code */}
                     <div className="bg-white shadow-[6px_6px_0_0_#000] p-6 border-2 border-black">
                         <div className="flex justify-between items-center">
-                            <span className="font-mono text-black/40 text-sm">04</span>
+                            <span className="font-mono text-black/40 text-sm">03</span>
                             <span className="flex justify-center items-center bg-[#FFD23F] border-2 border-black w-11 h-11 text-2xl">
                                 <i className="ri-qr-code-line" />
                             </span>

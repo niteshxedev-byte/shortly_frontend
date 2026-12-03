@@ -4,8 +4,8 @@ const Navigation = () => {
     return (
         <nav className="flex justify-between items-center px-4 py-3 border-b w-full h-16 navigation">
             <Link to="/" className="flex items-center gap-2 shrink-0">
-                <img src="/icon.svg" alt="Shortly logo" className="w-8 h-8" />
-                <h3 className="font-extrabold text-2xl font_oswald">Shortly</h3>
+                <img src="/icon.svg" alt="short_link logo" className="w-8 h-8" />
+                <h3 className="font-extrabold text-2xl font_oswald">short_link</h3>
             </Link>
 
             <div className="flex items-center gap-3">

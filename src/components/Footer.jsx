@@ -33,7 +33,7 @@ const Footer = () => {
                     {/* Brand */}
                     <div>
                         <h2 className="font-['Oswald'] font-bold text-5xl sm:text-6xl uppercase leading-none">
-                            Shortly
+                            short_link
                         </h2>
                         <p className="mt-4 max-w-xs text-[#EFEDE6]/60">
                             Short links, QR codes and click stats. Built by{" "}
@@ -96,9 +96,9 @@ const Footer = () => {
 
                 {/* Bottom bar */}
                 <div className="flex flex-wrap justify-between items-center gap-2 mt-14 py-6 border-[#EFEDE6]/20 border-t-2 font-mono text-[#EFEDE6]/50 text-xs">
-                    <p>© {new Date().getFullYear()} Shortly</p>
+                    <p>© {new Date().getFullYear()} short_link</p>
                     <p>
-                        Shortly by{" "}
+                        short_link by{" "}
                         <a
                             href="https://niteshxe.dev"
                             target="_blank"

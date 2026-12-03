@@ -41,7 +41,7 @@ const Heroheading = () => {
                 {/* Left: text */}
                 <div>
                     <p className="font-mono text-sm uppercase tracking-wider">
-                        / Shortly — url shortener
+                        / short_link — url shortener
                     </p>
 
                     <h1 className="mt-4 font-['Oswald'] font-bold text-6xl sm:text-8xl uppercase leading-[0.9]">
@@ -107,7 +107,7 @@ const Heroheading = () => {
 
                     <p className="font-mono text-black/50 text-xs uppercase">After</p>
                     <p className="mt-1 font-['Oswald'] font-semibold text-4xl">
-                        shortly.app/x7dsCKp2
+                        short_link.app/x7dsCKp2
                     </p>
                 </div>
             </div>
